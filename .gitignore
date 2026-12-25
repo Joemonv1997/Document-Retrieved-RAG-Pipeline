@@ -1,0 +1,68 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# --- Secrets & API Keys ---
+.env
+.env
+*.pem
+*.key
+secrets.json
+
+# --- Python & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.python-version
+knowledge_rag/
+# --- Vector Databases & Embeddings (Local) ---
+chroma_db/
+chroma/
+*.sqlite3
+*.db
+faiss_index/
+qdrant_storage/
+milvus_data/
+*.pkl
+*.npy
+*.faiss
+
+# --- Raw Data & Document Ingestion ---
+# Ignore large local docs, keep sample data if needed
+data/raw/
+data/processed/
+*.pdf
+*.docx
+*.csv
+*.jsonl
+*.parquet
+!data/sample/*
+
+# --- Model Caches (HuggingFace, Ollama, Torch) ---
+.cache/
+models/
+*.bin
+*.safetensors
+*.gguf
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# --- IDE & OS Junk ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
